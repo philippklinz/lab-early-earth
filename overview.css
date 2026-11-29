@@ -84,12 +84,12 @@ main:focus { outline-offset:-3px; }
 
 /* Overview-only header: the Learning Labs portal's component pattern (561fa6a). */
 .ee-overview .mo-btn { transition-property:transform; }
-.ee-overview .ee-header-inner { min-height:76px; gap:8px 16px; padding-block:12px; }
+.ee-overview .ee-header-inner { min-height:76px; gap:8px 16px; padding-block:12px; flex-wrap:nowrap; }
 .ee-overview .ee-brand { display:inline-flex; flex:1 1 min-content; max-inline-size:max-content; gap:12px; }
 .ee-overview .ee-brand:hover { color:var(--mo-accent-active); }
 .ee-overview .ee-brand-mark { display:block; flex:none; block-size:var(--mo-control-height); inline-size:auto; color:var(--mo-rail-text); }
-.ee-overview .ee-brand-name { font-size:1.125rem; line-height:1.1; letter-spacing:.02em; }
-.ee-overview .ee-header-tools { gap:8px; margin-inline-start:auto; }
+.ee-overview .ee-brand-name { min-width:0; font-size:1.125rem; line-height:1.1; letter-spacing:.02em; }
+.ee-overview .ee-header-tools { flex:none; gap:8px; margin-inline-start:auto; }
 .ee-language-menu { position:relative; }
 .ee-language-menu summary { gap:10px; list-style:none; cursor:pointer; }
 .ee-language-menu summary::-webkit-details-marker { display:none; }
@@ -115,7 +115,7 @@ details[open] > summary > .ee-chevron { transform:translateY(2px) rotate(225deg)
 
 .ee-hero-graphic svg text { font-family:var(--mo-mono); }
 .ee-hero-graphic figcaption { margin-top:4px; }
-.ee-scientific { border-top:1px solid var(--mo-border-strong); margin-top:28px; padding-top:20px; font-size:13px; color:var(--mo-muted); overflow-wrap:anywhere; }
+.ee-scientific { max-width:none; border-top:1px solid var(--mo-border-strong); margin-top:28px; padding-top:20px; font-size:13px; color:var(--mo-muted); overflow-wrap:anywhere; }
 .ee-scientific a { font-weight:700; }
 .ee-related { grid-template-columns:minmax(0,1fr); }
 .ee-related a { max-width:52rem; }

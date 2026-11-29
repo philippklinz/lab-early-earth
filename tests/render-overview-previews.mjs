@@ -11,6 +11,7 @@ try {
   for (const [name,file,width,theme] of [
     ['overview-desktop','index.html',1440,'light'],
     ['overview-mobile','index.html',390,'light'],
+    ['overview-narrow','index.html',320,'light'],
     ['overview-dark','index.html',1440,'dark'],
     ['overview-english-desktop','en.html',1440,'light'],
     ['overview-english-mobile','en.html',320,'light'],

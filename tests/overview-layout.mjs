@@ -32,7 +32,7 @@ try {
       assert.equal(layout.width,width,`${file}/${theme}/${width}: viewport`);
       assert.ok(layout.scroll<=width+1,`${file}/${theme}/${width}: overflow ${layout.scroll}`);
       assert.ok(layout.gutters.every(g=>g.every(v=>v>=17)),`${file}/${width}: page gutters`);
-      assert.ok(layout.brand.right<=layout.tools.left+1,`${file}/${width}: header controls overlap brand`);
+      assert.ok(layout.brand.right<=layout.tools.left+1,`${file}/${width}: header controls overlap brand: ${JSON.stringify(layout)}`);
       assert.ok(layout.brand.bottom>=layout.tools.top&&layout.tools.bottom>=layout.brand.top,`${file}/${width}: header stays on one row`);
       assert.deepEqual(layout.clipped,[],`${file}/${width}: SVG text clipping`);
       checked++;
