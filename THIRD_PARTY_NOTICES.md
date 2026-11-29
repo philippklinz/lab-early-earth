@@ -16,7 +16,16 @@
 - **Live style guide:** https://philippklinz.github.io/modern-objectivity-style/
 - **Version:** practical style v0.1.0 draft; source CSS blob `c6af71a8688b9001313d19a642e8f308fa463280`.
 - **License:** GNU GPL version 2 only, GPL-2.0-only.
-- **Integration:** Unmodified local copy in `modern-objectivity.css`. Project-specific stage CSS is in `earth-lab.css`.
+- **Integration:** The five experiment pages retain the unmodified local copy in `modern-objectivity.css`. Project-specific stage CSS is in `earth-lab.css`.
+- **Overview kit:** `vendor/modern-objectivity-overview/modern-objectivity.css` and its `fonts/` directory are unmodified copies from `starter/` at commit `18a78bc5509bf8407600e87c19b5825fbc6cbf63`. The overview-only adaptations are in `overview.css`.
+- **Component references:** Learning Labs header at `561fa6acb0b1d154a1f6acd54b314dbb7a405107` and Human Origins overview at `20a1bd385a3b3ef012b54fe1d156240648b9a90a`, both GPL-2.0-only. Components are copied locally; there is no cross-repository runtime dependency.
+
+## Liberation web fonts
+
+- **Files:** `vendor/modern-objectivity-overview/fonts/liberation/`, copied with the overview style kit above.
+- **Source:** LiberationFontsWeb, commit `991e89ba225875d100b5bc4048626e8b6ac93927`; upstream provenance and file hashes are retained in `PROVENANCE.json`.
+- **Licences:** Liberation Sans, Serif and Mono: SIL Open Font License 1.1 (`LICENSE`). Liberation Sans Narrow: GPL v2 with font exception (`LICENSE-Sans-Narrow.txt`, `COPYING-Sans-Narrow`). `AUTHORS` is preserved. Font binaries and CSS are unmodified.
+- **Integration:** Local WOFF2 resources, no font CDN. Fonts load only when used by the browser.
 
 ## Geological-time terminology lesson
 

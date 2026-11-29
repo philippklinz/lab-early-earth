@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ee-brand-mark" width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="bevel" aria-hidden="true" focusable="false">
+  <circle cx="22" cy="23" r="12"/>
+  <path d="M13 19L20 16L24 20L22 25L29 29M16 30L20 28" stroke-width="1.5"/>
+  <g stroke="var(--mo-accent, #49d9c6)">
+    <path d="M10 26C4 29 2 33 4 35C7 39 18 35 28 29C38 23 43 17 40 14C38 12 34 13 31 14"/>
+    <path d="M31 7L34 3L39 5L38 10L33 11Z"/>
+    <path d="M25 5H29M7 13H11M9 11V15" stroke-width="1.5"/>
+  </g>
+</svg>

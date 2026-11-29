@@ -25,6 +25,15 @@ Entstehung der Erde, frühe Kruste, Ozeane, Atmosphäre und geologische Zeit.
 - `04_junge_erde.html` + `young-earth.js`: functional early-Earth process explorer with three conceptual SVG views and separate observations, interpretations and unknowns.
 - `05_geologische_methoden.html` + `geological-methods.js`: working stratigraphy exercise, ideal closed-system uranium decay calculator and evidence case browser.
 
+### Overview editions
+
+- `index.html` (German) and `en.html` (English) share the Learning Labs header pattern: original planet mark/name, native language menu and appearance toggle. The five experiment pages currently remain German; the English overview labels those destinations explicitly.
+- Edit `templates/overview.html` and `locales/*.json`, then run `node tools/render-overview.mjs`. The committed HTML works directly, including language links without JavaScript. The utility is editorial, never a required deployment build.
+- Overview-only styling is in `overview.css`; `overview.js` handles the language disclosure and preserves the current section. `overview-theme.js` follows the device unless explicitly changed, then carries that choice between the two editions with a query parameter. No storage or external runtime service is used by the overview.
+- Use the exact local kit in `vendor/modern-objectivity-overview/` (Modern Objectivity commit `18a78bc5509bf8407600e87c19b5825fbc6cbf63`, `starter/`), including Liberation fonts and notices. Header reference: Learning Labs `561fa6acb0b1d154a1f6acd54b314dbb7a405107`; overview pattern: Human Origins `20a1bd385a3b3ef012b54fe1d156240648b9a90a`. Keep square UI corners and 44px minimum action heights.
+- The experiment pages still use their existing root `modern-objectivity.css` and `earth-lab.css`. Do not migrate those pages or their storage/data as a side effect of overview edits.
+- Check `node tools/render-overview.mjs --check`, `node --test tests/proto-model.test.cjs`, `node tests/overview-layout.mjs` and `node tests/overview-presentation.mjs`. The latter two use Playwright only for development/CI; screenshots come from `tests/render-overview-previews.mjs`. Never imply that these overview checks validate WebGL or geological science.
+
 ## Scientific responsibility
 
 Frühe Umweltbedingungen und Datierungen sind aus indirekten Belegen rekonstruiert. Keine lückenlose oder scheinbar exakt beobachtete Erdgeschichte behaupten.
@@ -45,7 +54,7 @@ Frühe Umweltbedingungen und Datierungen sind aus indirekten Belegen rekonstruie
 
 ## Design direction
 
-Modern Objectivity, as documented in the provisional Apperception Machinery BrandBook:
+Modern Objectivity; the overview uses the current practical style kit described above. Existing experiment stages retain the earlier reference:
 - Quiet graphical UI stage; graphite, warm near-white, signal turquoise `#009E98`.
 - Liberation Sans, Liberation Serif, Liberation Mono with fallbacks.
 - Accessibility: responsive layout, keyboard operability, discernible focus, explanatory labels, reduced-motion support.
@@ -72,7 +81,7 @@ Modern Objectivity, as documented in the provisional Apperception Machinery Bran
 
 ## Modern Objectivity implementation
 
-Use the **locally vendored** `modern-objectivity.css` (the v0.1 draft [practical style kit](https://philippklinz.github.io/modern-objectivity-style/), source SHA `c6af71a8688b9001313d19a642e8f308fa463280`). Preserve the vendor stylesheet as an exact copy; make stage-specific changes in the local page styles and prefer `--mo-*` semantic tokens. This is a reference style, **not a universal visual mandate**. Keep the standalone site functioning with no CDN dependencies. If upgrading the kit, compare behavior and update attribution/version notes.
+The **experiment pages** use the locally vendored root `modern-objectivity.css` (the v0.1 draft [practical style kit](https://philippklinz.github.io/modern-objectivity-style/), source SHA `c6af71a8688b9001313d19a642e8f308fa463280`). The overview uses the separately pinned newer kit documented above. Preserve both vendor stylesheets as exact copies; make stage-specific changes in the local page styles and prefer `--mo-*` semantic tokens. This is a reference style, **not a universal visual mandate**. Keep the standalone site functioning with no CDN dependencies. If upgrading the kit, compare behavior and update attribution/version notes.
 
 ## Agreed lab structure (planning)
 
