@@ -4,6 +4,10 @@ Ein eigenständiges, interaktives Lernlabor zur Entstehung der Erde und zur geol
 
 **Online:** https://philippklinz.github.io/lab-early-earth/
 
+Die Übersicht ist auf [Deutsch](index.html) und [Englisch](en.html) verfügbar. Header, Sprachwahl, Hell-/Dunkelschalter und Karten folgen dem Learning-Labs-Muster. Die fünf Unterlabore öffnen vorerst auf Deutsch; die englische Übersicht kennzeichnet das an den Links.
+
+Die beiden Übersichten werden aus `templates/overview.html` und `locales/de.json` / `locales/en.json` gepflegt: `node tools/render-overview.mjs` aktualisiert die fertigen HTML-Dateien und das Favicon. Die Website benötigt keinen Build und lädt keine Übersetzungen zur Laufzeit. Das neue Planeten-Icon ist in `assets/early-earth-mark.svg` hinterlegt.
+
 ## Jetzt ausprobieren
 
 | Unterlabor | Seite | Was funktioniert? |
@@ -11,11 +15,10 @@ Ein eigenständiges, interaktives Lernlabor zur Entstehung der Erde und zur geol
 | 01 — Proto-Erde | [01_protoerde.html](01_protoerde.html) | Ein zusammenhängendes **schematisches** 3D-Modell mit neun Entwicklungsstationen, Kamerafahrt, frei beweglichem Regler, Theia-Einschlag und Mondbildung. Breite Bühne, Erklärungen darunter. |
 | 02 — Geological Time Explorer | [02_zeitmassstab.html](02_zeitmassstab.html) | Maßstabsgetreue Zeitachse mit Zoom, Auswahl, **36 illustrierten Zeitporträts** und aufklappbarer Erklärung der Zeiteinteilung: Äon, Ära, Periode, Epoche und Alter (Age). |
 | 03 — Geological Time Trainer | [03_zeittrainer.html](03_zeittrainer.html) | Multiple Choice, Reihenfolge, Zuordnung, numerische Grenzwerte, Platzierung, aktive Erinnerung, tägliche Wiederholungen und Lückentabelle. |
-
 | 04 — Die junge Erde | [04_junge_erde.html](04_junge_erde.html) | Vier auswählbare Prozesse mit Oberfläche/Querschnitt/Atmosphärenansicht; Beobachtungen, Interpretationen und wissenschaftliche Unsicherheiten getrennt. |
 | 05 — Wie wissen wir das? | [05_geologische_methoden.html](05_geologische_methoden.html) | Vier Fragen zur relativen Stratigraphie, ein interaktiver idealisierter Uran-Zerfallsrechner und Beweisketten zu Zirkonen, Meteoriten, alten Gesteinen und Mondproben. |
 
-Die ersten drei Unterlabore bleiben eigenständig; 04 und 05 sind über die Startseite und das globale Labormenü erreichbar.
+Alle fünf Unterlabore sind im gemeinsamen Kartenraster der Übersicht erreichbar und lassen sich unabhängig nutzen.
 
 ## Die junge Erde und geologische Methoden
 
@@ -85,12 +88,14 @@ Der Einstieg zeigt bereits eine protoplanetare Scheibe um die junge Sonne. Die e
 ## Architektur
 
 - GitHub Pages, statisches HTML, CSS und JavaScript; kein Backend, Build oder Framework erforderlich.
-- Lokal versionierte [Modern-Objectivity-Referenz-CSS](https://philippklinz.github.io/modern-objectivity-style/) (`modern-objectivity.css`) und eigenständige Labor-Bühne (`earth-lab.css`).
+- Die Übersicht verwendet die aktuelle, lokal versionierte [Modern-Objectivity-Referenz](https://philipp-klinz.net/modern-objectivity-style/) unter `vendor/modern-objectivity-overview/`, lokale Liberation-Schriften sowie `overview.css`. Die fünf Experimente behalten ihre bisherige Referenz-CSS (`modern-objectivity.css`) und Labor-Bühne (`earth-lab.css`).
 - `timeline.js` und `trainer.js` verwenden dieselbe geologische Quelle (`time-data.js`) ohne Fremddienste.
 - `proto-model.js` liefert den reversiblen Modellzustand und die Erklärungen; `proto-controls.js` steuert die Bedienung; `proto-earth.js` rendert die dauerhafte Szene. `proto-earth.css` gestaltet die breite Bühne. Ohne WebGL ist die textliche Nutzung weiterhin möglich.
 - Die neue Zeitskala ist gegen ICS 2026/06 abgeglichen; die Funktionslogik wurde statisch und mithilfe simulierter DOM-Interaktionen geprüft. Ein umfassender visueller und assistiver Browser-Test steht noch aus.
 
 ## Entwicklung und Lizenzen
+
+Übersicht prüfen: `node tools/render-overview.mjs --check`. Die Browser-Prüfungen `tests/overview-layout.mjs` und `tests/overview-presentation.mjs` prüfen beide Sprachen, Hell/Dunkel, zwölf Bildschirmbreiten, Tastaturbedienung und Sprachwechsel mit und ohne JavaScript. Der GitHub-Actions-Workflow `overview-checks.yml` installiert Playwright nur für diese Prüfungen und stellt Desktop-/Mobil-Screenshots bereit.
 
 Modell-Verhalten prüfen: `node --test tests/proto-model.test.cjs`. Zusätzlich müssen Kamerafahrt, Einschlag, Pausenverhalten, Text-Fallback und die breite Ansicht im Browser geprüft werden; ein Zahlen-/Zustandstest ersetzt keine visuelle Prüfung.
 

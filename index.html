@@ -1,32 +1,53 @@
 <!doctype html>
+<!-- Edited through templates/overview.html and locales/. Serve this HTML directly; no runtime build. -->
 <html lang="de">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f3f7f7">
-<meta name="description" content="Learning Lab 01: Entstehung der Erde, geologische Zeitskala, tägliches Lernen und schematische Three.js-Modelle.">
-<title>Die frühe Erde — Learning Lab 01</title>
-<link rel="stylesheet" href="modern-objectivity.css">
-<link rel="stylesheet" href="earth-lab.css">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f3f7f7"><meta name="description" content="Entdecke die Entstehung der Erde und geologische Zeit: fünf interaktive Labore mit 3D-Modell, Zeitleiste, Zeittrainer, junger Erde und geologischen Methoden."><title>Die frühe Erde — Learning Lab 01</title><link rel="alternate" hreflang="de" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="icon" href="assets/early-earth-favicon.svg" type="image/svg+xml">
+<script src="overview-theme.js"></script>
+<link rel="stylesheet" href="vendor/modern-objectivity-overview/modern-objectivity.css">
+<link rel="stylesheet" href="overview.css">
+<script defer src="overview.js"></script>
 </head>
-<body class="earth-stage">
-<a href="#main" class="earth-skip">Zum Inhalt springen</a>
-<header class="earth-header"><div class="earth-wrap earth-header-inner">
-<a href="index.html" class="earth-brand"><span class="earth-symbol" aria-hidden="true">◉</span><span class="earth-brand-name">DIE FRÜHE ERDE<small>LEARNING LAB / 01</small></span></a>
-<nav class="earth-nav" aria-label="Labor-Navigation"><a href="index.html" aria-current="page">Übersicht</a><a href="01_protoerde.html">Proto-Erde 3D</a><a href="02_zeitmassstab.html">Zeitskala</a><a href="03_zeittrainer.html">Zeittrainer</a><a href="04_junge_erde.html">Junge Erde</a><a href="05_geologische_methoden.html">Methoden</a><a href="https://philippklinz.github.io/learning-labs/" class="earth-home-link">Alle Labore ↗</a></nav>
-</div></header>
-<main id="main">
-<div class="earth-wrap">
-<div class="earth-hero">
- <div class="earth-hero-copy">
-  <div class="earth-overline">GEOLOGICAL LEARNING LABORATORY / 01</div>
-  <h1 class="earth-title">Wie wurde aus<br>Staub ein <em>Planet?</em></h1>
-  <p class="earth-lead">Untersuche die Entstehung der Erde und entdecke 4,567 Milliarden Jahre geologische Zeit – mit 3D-Modellen, einer maßstabsgetreuen Zeitleiste und einem Trainer fürs Gedächtnis.</p>
-  <p class="earth-note">Du kannst frei erkunden. Die Zeitgliederung folgt der International Commission on Stratigraphy, Version 2026/06. Der Beginn der Skala um 4567 Ma ist nicht der punktgenaue Entstehungstag unseres Planeten.</p>
-  <div class="earth-hero-actions"><a class="mo-btn mo-btn-primary mo-btn-lg" href="02_zeitmassstab.html">Zeitleiste erkunden →</a><a class="mo-btn mo-btn-lg" href="03_zeittrainer.html">Zeitskala lernen</a><a class="mo-btn mo-btn-lg" href="01_protoerde.html">Proto-Erde in 3D ↗</a></div>
- </div>
- <div class="earth-figure" role="img" aria-label="Schematische Illustration einer glühenden Proto-Erde, umgeben von Material und Umlaufbahnen">
-  <div class="figure-title"><span>FIG. 001 / PROTO-EARTH</span><span>ILLUSTRATION · NOT TO SCALE</span></div>
-  <svg viewBox="0 0 420 300" fill="none" aria-hidden="true">
+<body class="ee-overview"><a class="ee-skip" href="#main">Zum Inhalt springen</a><header class="ee-header" data-theme="dark">
+  <div class="ee-wrap ee-header-inner">
+    <a class="ee-brand" href="index.html" aria-label="Die frühe Erde – Übersicht">
+      <svg xmlns="http://www.w3.org/2000/svg" class="ee-brand-mark" width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="bevel" aria-hidden="true" focusable="false">
+  <circle cx="22" cy="23" r="12"/>
+  <path d="M13 19L20 16L24 20L22 25L29 29M16 30L20 28" stroke-width="1.5"/>
+  <g stroke="var(--mo-accent, #49d9c6)">
+    <path d="M10 26C4 29 2 33 4 35C7 39 18 35 28 29C38 23 43 17 40 14C38 12 34 13 31 14"/>
+    <path d="M31 7L34 3L39 5L38 10L33 11Z"/>
+    <path d="M25 5H29M7 13H11M9 11V15" stroke-width="1.5"/>
+  </g>
+</svg>
+      <strong class="ee-brand-name">DIE FRÜHE ERDE</strong>
+    </a>
+    <div class="ee-header-tools">
+      <details class="ee-language-menu">
+        <summary class="mo-btn"><span class="mo-sr-only">Sprache wählen · </span>Deutsch<span class="ee-chevron" aria-hidden="true"></span></summary>
+        <nav class="ee-language-options" aria-label="Sprache wählen"><a lang="de" hreflang="de" href="index.html" aria-current="page">Deutsch</a>
+<a lang="en" hreflang="en" href="en.html">English</a></nav>
+      </details>
+      <button type="button" class="mo-btn ee-theme-toggle" aria-label="Dunkle Darstellung" title="Dunkle Darstellung" aria-pressed="false" hidden>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="ee-hero-band" data-theme="dark" aria-labelledby="hero-title">
+  <div class="ee-wrap ee-hero">
+    <div class="ee-hero-copy">
+      <p class="ee-eye">LAB 01 / DIE FRÜHE ERDE</p>
+      <h1 id="hero-title">Wie wurde aus<br>Staub ein <em>Planet?</em></h1>
+      <p class="ee-lead">Untersuche die Entstehung der Erde und entdecke 4,567 Milliarden Jahre geologische Zeit.</p>
+      <p class="ee-hero-intro">Drehe ein 3D-Modell, erkunde eine maßstabsgetreue Zeitleiste oder trainiere dein Gedächtnis. Du kannst frei wählen, womit du beginnst.</p>
+      <div class="ee-actions"><a class="ee-action primary" href="#labore">Unterlabore entdecken <span aria-hidden="true">↓</span></a><a class="ee-action" href="01_protoerde.html" hreflang="de">Proto-Erde in 3D <span aria-hidden="true">→</span></a></div>
+    </div>
+    <figure class="ee-hero-graphic">
+      <div class="ee-figure-label"><span>FIG. 01 / PROTO-ERDE</span><span aria-hidden="true">+</span></div>
+      <svg viewBox="0 0 420 300" fill="none" aria-hidden="true">
    <defs>
     <radialGradient id="planet-shade" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#ffd39e"/><stop offset=".27" stop-color="#e68f5c"/><stop offset=".62" stop-color="#a94b37"/><stop offset=".85" stop-color="#54292b"/><stop offset="1" stop-color="#1e2d32"/></radialGradient>
     <radialGradient id="halo"><stop offset=".2" stop-color="#ed935a" stop-opacity=".3"/><stop offset="1" stop-color="#d16d49" stop-opacity="0"/></radialGradient>
@@ -41,90 +62,109 @@
    <path d="M151 185c34-20 42 19 66 11s32-12 48 2" stroke="#f99e5a" stroke-opacity=".62" stroke-width="4" stroke-linecap="round"/>
    <circle cx="80" cy="140" r="9" fill="#cc8f69"/><circle cx="350" cy="192" r="6" fill="#88aead"/><circle cx="321" cy="74" r="5" fill="#a5c5bd"/><circle cx="93" cy="230" r="4" fill="#ebaa7e"/>
    <path d="M32 28v-9h10M379 19h10v9M32 274v9h10M379 283h10v-9" stroke="#a2c2b7" opacity=".52"/>
-   <text x="26" y="60" fill="#88b7ac" font-family="monospace" font-size="10" letter-spacing="1.4">ILLUSTRATIVE MODEL</text>
+   <text x="26" y="60" fill="#88b7ac" font-family="monospace" font-size="10" letter-spacing="1.4">SCHEMATISCHES MODELL</text>
    <path d="M305 222 347 254" stroke="#92b5aa" stroke-opacity=".8"/><text x="295" y="272" fill="#b7d4cb" font-family="monospace" font-size="10">HADAIKUM</text>
   </svg>
-  <div class="figure-foot"><span>ZEIT: HADAIKUM · CA. 4567–4031 Ma</span><span>01 / ERDENTSTEHUNG</span></div>
- </div>
-</div>
-</div>
-<section class="earth-segment-surface"><div class="earth-wrap">
-<div class="earth-section-heading"><div><div class="earth-overline">01 / UNTERLABORE</div><h2>Drei Wege, die Erde zu verstehen.</h2></div><p>Experimentieren, zeitlich einordnen und aktiv erinnern. Alle drei Unterlabore sind bereits bedienbare Prototypen.</p></div>
-<div class="earth-card-grid">
- <article class="earth-module-card">
- <div class="earth-module-art"><svg viewBox="0 0 250 110" fill="none"><circle cx="124" cy="56" r="36" fill="#b75f48" stroke="#e4aa82"/><circle cx="124" cy="56" r="23" fill="#de8454" stroke="#f2b077"/><ellipse cx="125" cy="55" rx="94" ry="29" transform="rotate(-18 125 55)" stroke="#a9cbb7" stroke-dasharray="5 6"/><circle cx="210" cy="21" r="8" fill="#d7a48b"/></svg></div>
- <div class="earth-module-body"><div class="earth-overline">UNTERLABOR 01 / THREE.JS</div><h3>Die Proto-Erde</h3><p>Von der jungen Sonne zur Erde: Erkunde ein zusammenhängendes 3D-Modell mit fließenden Übergängen, Theia-Einschlag und Mondbildung. Drehen, anhalten und vor- oder zurückgehen.</p></div>
- <div class="earth-module-bottom"><a href="01_protoerde.html">3D-Modell öffnen ↗</a><span class="earth-stage-tag live">PROTOTYP</span></div>
- </article>
- <article class="earth-module-card">
- <div class="earth-module-art"><svg viewBox="0 0 250 110" fill="none"><rect x="15" y="30" width="25" height="50" fill="#b97962"/><rect x="40" y="30" width="83" height="50" fill="#8e667e"/><rect x="123" y="30" width="105" height="50" fill="#687fa0"/><rect x="228" y="30" width="7" height="50" fill="#3e9a88"/><path d="M15 23h220M15 86h220" stroke="#c0ddd1"/><text x="15" y="17" fill="#a5ccc0" font-size="9" font-family="monospace">4567 Ma</text><text x="196" y="102" fill="#a5ccc0" font-size="9" font-family="monospace">HEUTE</text></svg></div>
- <div class="earth-module-body"><div class="earth-overline">UNTERLABOR 02 / EXPLORE</div><h3>Geological Time Explorer</h3><p>Zoome durch die Erdgeschichte, wähle Äonen, Ären und Perioden. Jede Zeitspanne wird proportional zu ihrer Dauer gezeigt.</p></div>
- <div class="earth-module-bottom"><a href="02_zeitmassstab.html">Zeitleiste öffnen ↗</a><span class="earth-stage-tag live">INTERAKTIV</span></div>
- </article>
- <article class="earth-module-card">
- <div class="earth-module-art"><svg viewBox="0 0 250 110"><g stroke="#83c3b5" stroke-width="1.5" fill="#1d4146"><rect x="30" y="26" width="54" height="54" rx="5"/><rect x="96" y="26" width="54" height="54" rx="5"/><rect x="162" y="26" width="54" height="54" rx="5"/></g><text x="57" y="60" text-anchor="middle" fill="#bcf2e4" font-size="22" font-family="monospace">?</text><text x="123" y="60" text-anchor="middle" fill="#bcf2e4" font-size="22" font-family="monospace">?</text><text x="189" y="60" text-anchor="middle" fill="#bcf2e4" font-size="22" font-family="monospace">✓</text></svg></div>
- <div class="earth-module-body"><div class="earth-overline">UNTERLABOR 03 / ACTIVE RECALL</div><h3>Geological Time Trainer</h3><p>Vier Äonen, drei Ären, zwölf Perioden – Reihenfolge, Hierarchie und Zeitgrenzen üben. Lokaler Lernstand ohne Account und ohne Streaks.</p></div>
- <div class="earth-module-bottom"><a href="03_zeittrainer.html">Jetzt üben ↗</a><span class="earth-stage-tag live">INTERAKTIV</span></div>
- </article>
-</div>
-</div></section>
-<section class="earth-wrap earth-mini"><div class="earth-section-heading"><div><div class="earth-overline">02 / WEITERFORSCHEN</div><h2>Was kommt danach?</h2></div><p>Auch die beiden nächsten Unterlabore sind jetzt geöffnet: untersuche die junge Erde und teste, wie Geologen zu ihren Erkenntnissen gelangen.</p></div>
-<div class="earth-card-grid">
-  <article class="earth-module-card">
-    <div class="earth-module-art">
-      <svg viewBox="0 0 250 110" fill="none" aria-hidden="true">
-        <defs><clipPath id="young-earth-clip"><circle cx="125" cy="56" r="38"/></clipPath></defs>
-        <circle cx="125" cy="56" r="45" stroke="#6bb2af" stroke-width="1.5" stroke-dasharray="4 6" opacity=".7"/>
-        <circle cx="125" cy="56" r="38" fill="#bd7655" stroke="#cfa98c" stroke-width="1.5"/>
+      <figcaption>Glühende Proto-Erde, Material und Umlaufbahnen – eine schematische Illustration.<br>Größen, Abstände und Oberflächen sind nicht maßstabsgetreu.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="ee-section alt" id="labore" aria-labelledby="labs-title">
+  <div class="ee-wrap">
+    <div class="ee-section-heading"><div><p class="ee-eye">01 / SELBST ERKUNDEN</p><h2 id="labs-title">Fünf Zugänge zur Erdgeschichte<span class="ee-period">.</span></h2></div><p>Experimentieren, zeitlich einordnen und aktiv erinnern. Jedes Unterlabor lässt sich unabhängig erkunden.</p></div>
+    <div class="ee-catalog-bar"><span>FÜNF BEDIENBARE UNTERLABORE</span><a href="#grundlagen">Zeit, Modelle und Belege <span aria-hidden="true">↓</span></a></div>
+
+    <div class="ee-card-grid"><article class="ee-card">
+  <div class="ee-card-meta"><span>LAB 01</span><span class="ee-tag">PROTOTYP</span></div>
+  <div class="ee-card-art"><svg viewBox="0 0 250 110" fill="none" aria-hidden="true" focusable="false"><circle cx="124" cy="56" r="36" fill="currentColor" stroke="currentColor" fill-opacity=".14" /><circle cx="124" cy="56" r="23" fill="currentColor" stroke="currentColor" fill-opacity=".14" /><ellipse cx="125" cy="55" rx="94" ry="29" transform="rotate(-18 125 55)" stroke="currentColor" stroke-dasharray="5 6" /><circle cx="210" cy="21" r="8" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" /></svg></div>
+  <div class="ee-card-body"><p class="ee-eye">ENTSTEHUNG / 3D-MODELL</p><h3>Die Proto-Erde</h3><p>Von der jungen Sonne zur Erde: Erkunde ein zusammenhängendes 3D-Modell mit fließenden Übergängen, Theia-Einschlag und Mondbildung. Drehen, anhalten und vor- oder zurückgehen.</p></div>
+  <div class="ee-card-foot"><a href="01_protoerde.html" hreflang="de" aria-label="Die Proto-Erde öffnen">Labor öffnen <span aria-hidden="true">→</span></a><a class="ee-card-source" href="https://github.com/philippklinz/lab-early-earth/blob/main/01_protoerde.html" aria-label="Quellcode: Die Proto-Erde">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ee-card">
+  <div class="ee-card-meta"><span>LAB 02</span><span class="ee-tag">INTERAKTIV</span></div>
+  <div class="ee-card-art"><svg viewBox="0 0 250 110" fill="none" aria-hidden="true" focusable="false"><rect x="15" y="30" width="25" height="50" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" /><rect x="40" y="30" width="83" height="50" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" /><rect x="123" y="30" width="105" height="50" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" /><rect x="228" y="30" width="7" height="50" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" /><path d="M15 23h220M15 86h220" stroke="currentColor" /><text x="15" y="17" fill="currentColor" font-size="9" font-family="monospace">4567 Ma</text><text x="196" y="102" fill="currentColor" font-size="9" font-family="monospace">HEUTE</text></svg></div>
+  <div class="ee-card-body"><p class="ee-eye">GEOLOGISCHE ZEIT</p><h3>Geological Time Explorer</h3><p>Zoome durch die Erdgeschichte, wähle Äonen, Ären und Perioden. Jede Zeitspanne wird proportional zu ihrer Dauer gezeigt. Entdecke 36 illustrierte Zeitporträts.</p></div>
+  <div class="ee-card-foot"><a href="02_zeitmassstab.html" hreflang="de" aria-label="Geological Time Explorer öffnen">Labor öffnen <span aria-hidden="true">→</span></a><a class="ee-card-source" href="https://github.com/philippklinz/lab-early-earth/blob/main/02_zeitmassstab.html" aria-label="Quellcode: Geological Time Explorer">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ee-card">
+  <div class="ee-card-meta"><span>LAB 03</span><span class="ee-tag">INTERAKTIV</span></div>
+  <div class="ee-card-art"><svg viewBox="0 0 250 110" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="1.5" fill="currentColor" fill-opacity=".14"><rect x="30" y="26" width="54" height="54" rx="0" /><rect x="96" y="26" width="54" height="54" rx="0" /><rect x="162" y="26" width="54" height="54" rx="0" /></g><text x="57" y="60" text-anchor="middle" fill="currentColor" font-size="22" font-family="monospace">?</text><text x="123" y="60" text-anchor="middle" fill="currentColor" font-size="22" font-family="monospace">?</text><text x="189" y="60" text-anchor="middle" fill="currentColor" font-size="22" font-family="monospace">✓</text></svg></div>
+  <div class="ee-card-body"><p class="ee-eye">AKTIV ERINNERN</p><h3>Geological Time Trainer</h3><p>Übe Reihenfolge, Hierarchie und Zeitgrenzen. Dein Lernstand bleibt auf deinem Gerät – ohne Konto und ohne Streaks.</p></div>
+  <div class="ee-card-foot"><a href="03_zeittrainer.html" hreflang="de" aria-label="Geological Time Trainer öffnen">Labor öffnen <span aria-hidden="true">→</span></a><a class="ee-card-source" href="https://github.com/philippklinz/lab-early-earth/blob/main/03_zeittrainer.html" aria-label="Quellcode: Geological Time Trainer">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ee-card">
+  <div class="ee-card-meta"><span>LAB 04</span><span class="ee-tag">INTERAKTIV</span></div>
+  <div class="ee-card-art"><svg viewBox="0 0 250 110" fill="none" aria-hidden="true" focusable="false">
+        <defs><clipPath id="young-earth-clip"><circle cx="125" cy="56" r="38" /></clipPath></defs>
+        <circle cx="125" cy="56" r="45" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 6" opacity=".7" />
+        <circle cx="125" cy="56" r="38" fill="currentColor" stroke="currentColor" stroke-width="1.5" fill-opacity=".14" />
         <g clip-path="url(#young-earth-clip)">
-          <circle cx="125" cy="56" r="33" fill="#cf9070"/>
-          <circle cx="125" cy="56" r="24" fill="#e9ad71"/>
-          <circle cx="125" cy="56" r="13" fill="#ffe1ab"/>
-          <path d="M125 56L164 16V100Z" fill="#14333b" opacity=".87"/>
-          <path d="M125 56L160 21A38 38 0 0 1 160 92Z" fill="#d28c61" opacity=".85"/>
-          <path d="M125 56L151 31A31 31 0 0 1 150 81Z" fill="#f0b87a"/>
-          <path d="M125 56L137 44A16 16 0 0 1 139 67Z" fill="#ffe4b0"/>
+          <circle cx="125" cy="56" r="33" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" />
+          <circle cx="125" cy="56" r="24" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" />
+          <circle cx="125" cy="56" r="13" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" />
+          <path d="M125 56L164 16V100Z" fill="currentColor" opacity=".87" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" />
+          <path d="M125 56L160 21A38 38 0 0 1 160 92Z" fill="currentColor" opacity=".85" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" />
+          <path d="M125 56L151 31A31 31 0 0 1 150 81Z" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" />
+          <path d="M125 56L137 44A16 16 0 0 1 139 67Z" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" />
         </g>
-        <path d="M81 58H49M163 58h35M125 11V3" stroke="#80c1b9" stroke-width="1.4"/>
-        <circle cx="48" cy="58" r="2.5" fill="#8ed3c6"/><circle cx="199" cy="58" r="2.5" fill="#8ed3c6"/>
-        <path d="M201 58h27" stroke="#80c1b9" stroke-width="1.4"/>
-        <text x="230" y="61" fill="#9fcfc4" font-family="monospace" font-size="7" text-anchor="end">KERN</text>
-      </svg>
+        <path d="M81 58H49M163 58h35M125 11V3" stroke="currentColor" stroke-width="1.4" />
+        <circle cx="48" cy="58" r="2.5" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" /><circle cx="199" cy="58" r="2.5" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" />
+        <path d="M201 58h27" stroke="currentColor" stroke-width="1.4" />
+        <text x="230" y="61" fill="currentColor" font-family="monospace" font-size="7" text-anchor="end">KERN</text>
+      </svg></div>
+  <div class="ee-card-body"><p class="ee-eye">KRUSTE, ATMOSPHÄRE &amp; WASSER</p><h3>Die junge Erde</h3><p>Vier erforschbare Prozesse von der Schmelze bis zu Atmosphäre und Wasser. Betrachte die Erde in drei Modellansichten und vergleiche Belege mit Hypothesen.</p></div>
+  <div class="ee-card-foot"><a href="04_junge_erde.html" hreflang="de" aria-label="Die junge Erde öffnen">Labor öffnen <span aria-hidden="true">→</span></a><a class="ee-card-source" href="https://github.com/philippklinz/lab-early-earth/blob/main/04_junge_erde.html" aria-label="Quellcode: Die junge Erde">Source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="ee-card">
+  <div class="ee-card-meta"><span>LAB 05</span><span class="ee-tag">INTERAKTIV</span></div>
+  <div class="ee-card-art"><svg viewBox="0 0 250 110" fill="none" aria-hidden="true" focusable="false">
+        <rect x="38" y="23" width="117" height="17" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" />
+        <rect x="38" y="40" width="117" height="17" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" />
+        <rect x="38" y="57" width="117" height="17" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" />
+        <rect x="38" y="74" width="117" height="17" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" />
+        <path d="M38 40H155M38 57H155M38 74H155" stroke="currentColor" stroke-width="1" opacity=".55" />
+        <path d="M93 91L100 69L94 59L104 40" stroke="currentColor" stroke-width="8" stroke-linecap="round" />
+        <path d="M93 91L100 69L94 59L104 40" stroke="currentColor" stroke-width="4" stroke-linecap="round" />
+        <circle cx="203" cy="50" r="29" stroke="currentColor" stroke-width="1.3" stroke-dasharray="3 4" />
+        <path d="M203 21A29 29 0 0 1 228 64" stroke="currentColor" stroke-width="5" />
+        <circle cx="203" cy="50" r="9" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.5" />
+        <path d="M168 79H227" stroke="currentColor" stroke-width="1" />
+        <text x="196" y="91" fill="currentColor" font-family="monospace" font-size="8" text-anchor="middle">HALBWERTSZEIT</text>
+      </svg></div>
+  <div class="ee-card-body"><p class="ee-eye">GEOLOGISCHE METHODEN</p><h3>Wie wissen wir das?</h3><p>Ordne Gesteinsschichten, experimentiere mit einer Isotopenuhr und untersuche Beweisketten aus Zirkonen, Meteoriten und Mondgesteinen.</p></div>
+  <div class="ee-card-foot"><a href="05_geologische_methoden.html" hreflang="de" aria-label="Das Methodenlabor öffnen">Labor öffnen <span aria-hidden="true">→</span></a><a class="ee-card-source" href="https://github.com/philippklinz/lab-early-earth/blob/main/05_geologische_methoden.html" aria-label="Quellcode: Geologische Methoden">Source <span aria-hidden="true">↗</span></a></div>
+</article></div>
+  </div>
+</section>
+<section class="ee-section ee-journeys" id="grundlagen" data-theme="dark" aria-labelledby="context-title">
+  <div class="ee-wrap">
+    <div class="ee-section-heading"><div><p class="ee-eye">02 / GRUNDLAGEN</p><h2 id="context-title">Zeit, Modelle und Belege<span class="ee-period">.</span></h2></div><p>Was zeigt eine Darstellung – und was können wir aus ihr schließen? Die Labore trennen Beobachtung, Modell und Deutung.</p></div>
+    <div class="ee-plain-grid">
+      <div class="ee-plain"><span class="ee-eye">ZEIT EINORDNEN</span><h3>Ein Maßstab für die Geschichte</h3><p>Die Zeiteinteilung folgt der International Commission on Stratigraphy, Version 2026/06. Der Skalenbeginn bei rund 4567 Millionen Jahren ist nicht der punktgenaue Entstehungstag unseres Planeten.</p></div>
+      <div class="ee-plain"><span class="ee-eye">MODELLE VERSTEHEN</span><h3>Eine Ansicht zum Erkunden</h3><p>Die Proto-Erde ist ein schematisches 3D-Modell. Größen, Abstände und Abläufe sind vereinfacht; der Regler ist keine kalibrierte Zeitachse. Das Modell ist keine physikalische Simulation.</p></div>
+      <div class="ee-plain"><span class="ee-eye">BELEGE PRÜFEN</span><h3>Von der Spur zur Deutung</h3><p>Vergleiche Gesteinsschichten, radiometrische Datierung und einzelne Fundstücke. Die junge Erde und das Methodenlabor unterscheiden Beobachtungen, Interpretationen und offene Fragen.</p></div>
     </div>
-    <div class="earth-module-body">
-      <div class="earth-overline">UNTERLABOR 04 / ERDWELT</div>
-      <h3>Die junge Erde</h3>
-      <p>Vier erforschbare Prozesse von der Schmelze bis zu Atmosphäre und Wasser. Betrachte die Erde in drei Modellansichten und vergleiche Belege mit Hypothesen.</p>
+    <p class="ee-scientific">Datengrundlage: <a href="https://stratigraphy.org/chart/">International Commission on Stratigraphy · International Chronostratigraphic Chart v2026/06</a> (CC BY 4.0). Weitere Quellen, Bearbeitungen und Lizenzen stehen in den <a href="THIRD_PARTY_NOTICES.md">Quellenhinweisen</a>.</p>
+  </div>
+</section>
+<section class="ee-section" aria-labelledby="more-title">
+  <div class="ee-wrap">
+    <div class="ee-section-heading"><div><p class="ee-eye">03 / WEITERFORSCHEN</p><h2 id="more-title">Vom Planeten zum Leben<span class="ee-period">.</span></h2></div><p>Eine optionale Wissensreise führt zur nächsten Frage: Wie könnte auf der jungen Erde Leben entstehen?</p></div>
+    <div class="ee-related">
+      <a href="https://philippklinz.github.io/lab-abiogenesis/" hreflang="de"><span class="ee-eye">LAB 02 / ABIOGENESE</span><strong>Wie könnte Leben entstehen?</strong><span>Erkunde die Frage nach dem Übergang von Chemie zu Leben.</span><span class="ee-related-arrow" aria-hidden="true">↗</span></a>
     </div>
-    <div class="earth-module-bottom"><a href="04_junge_erde.html">Junge Erde erkunden ↗</a><span class="earth-stage-tag live">INTERAKTIV</span></div>
-  </article>
-  <article class="earth-module-card">
-    <div class="earth-module-art">
-      <svg viewBox="0 0 250 110" fill="none" aria-hidden="true">
-        <rect x="38" y="23" width="117" height="17" fill="#8aaa9c"/>
-        <rect x="38" y="40" width="117" height="17" fill="#c8ad84"/>
-        <rect x="38" y="57" width="117" height="17" fill="#729ca8"/>
-        <rect x="38" y="74" width="117" height="17" fill="#af7661"/>
-        <path d="M38 40H155M38 57H155M38 74H155" stroke="#e6d7be" stroke-width="1" opacity=".55"/>
-        <path d="M93 91L100 69L94 59L104 40" stroke="#f2c2a5" stroke-width="8" stroke-linecap="round"/>
-        <path d="M93 91L100 69L94 59L104 40" stroke="#b65942" stroke-width="4" stroke-linecap="round"/>
-        <circle cx="203" cy="50" r="29" stroke="#94c7bb" stroke-width="1.3" stroke-dasharray="3 4"/>
-        <path d="M203 21A29 29 0 0 1 228 64" stroke="#82d1be" stroke-width="5"/>
-        <circle cx="203" cy="50" r="9" fill="#e6ac79"/>
-        <path d="M168 79H227" stroke="#8dbbb1" stroke-width="1"/>
-        <text x="196" y="91" fill="#a1ccc0" font-family="monospace" font-size="8" text-anchor="middle">HALBWERTSZEIT</text>
-      </svg>
-    </div>
-    <div class="earth-module-body">
-      <div class="earth-overline">UNTERLABOR 05 / METHODEN</div>
-      <h3>Wie wissen wir das?</h3>
-      <p>Ordne Gesteinsschichten, experimentiere mit einer Isotopenuhr und untersuche Beweisketten aus Zirkonen, Meteoriten und Mondgesteinen.</p>
-    </div>
-    <div class="earth-module-bottom"><a href="05_geologische_methoden.html">Methodenlabor öffnen ↗</a><span class="earth-stage-tag live">INTERAKTIV</span></div>
-  </article>
-  <div class="earth-mini-item"><span class="earth-overline">OPTIONALE WISSENSREISE</span><strong>Vom Planeten zum Leben</strong><p>Wie könnte auf der jungen Erde Leben entstehen? <a href="https://philippklinz.github.io/lab-abiogenesis/">LAB 02 – Abiogenese ↗</a> setzt die Fragestellung fort, bleibt aber technisch unabhängig.</p></div>
-</div></section>
-<div class="earth-wrap"><p class="earth-source"><strong>Datengrundlage:</strong> <a href="https://stratigraphy.org/chart/">International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06 ↗</a> (CC BY 4.0). Das 3D-Modell ist eine schematische Darstellung, keine wissenschaftliche Simulation. Die Website nutzt die <a href="https://philippklinz.github.io/modern-objectivity-style/">Modern-Objectivity-Stilreferenz</a> und enthält keine Benutzerkonten oder Telemetrie.</p></div>
-</main>
-<footer class="earth-footer"><div class="earth-wrap earth-footer-inner"><span>LEARNING LAB 01 · DIE FRÜHE ERDE<br>STATIC BY DESIGN · OPEN ACCESS · NO ACCOUNTS · NO TRACKING</span><span><a href="https://philippklinz.github.io/modern-objectivity-style/">Modern Objectivity ↗</a> · <a href="https://github.com/philippklinz/lab-early-earth">GitHub ↗</a> · <a href="LICENSE">GPL v2.0</a></span></div></footer>
-</body></html>
+  </div>
+</section>
+</main><footer class="ee-footer" data-theme="dark">
+  <div class="ee-wrap ee-footer-inner">
+    <p class="ee-footer-signature"><span>STATIC BY DESIGN · OPEN ACCESS · OPEN SOURCE</span><br><span>NO ACCOUNTS · NO TRACKING</span></p>
+    <nav class="ee-footer-links" aria-label="Weiterführende Links">
+      <a href="https://philipp-klinz.net/learning-labs/">Alle Learning Labs <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/philippklinz/lab-early-earth">Source <span aria-hidden="true">↗</span></a>
+      <a href="https://philipp-klinz.net/modern-objectivity-style/">Modern Objectivity <span aria-hidden="true">↗</span></a>
+      <a href="LICENSE">GPL v2.0</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

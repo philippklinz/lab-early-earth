@@ -1,0 +1,43 @@
+name: Early Earth overview checks
+
+on:
+  push:
+    paths: ['index.html', 'en.html', 'overview*', 'templates/**', 'locales/**', 'tools/**', 'assets/**', 'vendor/modern-objectivity-overview/**', 'tests/**', '.github/workflows/overview-checks.yml']
+  pull_request:
+    paths: ['index.html', 'en.html', 'overview*', 'templates/**', 'locales/**', 'tools/**', 'assets/**', 'vendor/modern-objectivity-overview/**', 'tests/**', '.github/workflows/overview-checks.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  overview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check published translations and existing model tests
+        run: |
+          node tools/render-overview.mjs --check
+          node --test tests/proto-model.test.cjs
+      - name: Install test-only browser dependencies
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Check overview layouts and language controls
+        run: |
+          node tests/overview-layout.mjs
+          node tests/overview-presentation.mjs
+      - name: Render review screenshots
+        if: always()
+        run: node tests/render-overview-previews.mjs
+      - name: Save review screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: early-earth-overview-review
+          path: test-output/*.png
+          retention-days: 14
